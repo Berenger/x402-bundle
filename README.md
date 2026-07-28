@@ -12,7 +12,7 @@ This bundle acts as a **Resource Server**: it does not implement wallets or dire
 ## Installation
 
 ```bash
-composer require ninjiwi/x402-bundle
+composer require berenger/x402-bundle
 ```
 
 Register the bundle in `config/bundles.php`:
